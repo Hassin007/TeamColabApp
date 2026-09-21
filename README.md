@@ -1,4 +1,3 @@
-```markdown
 # TeamSync — Real-Time Team Chat & Workspace Platform
 
 <p align="center">
@@ -174,4 +173,3 @@ npm run dev
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
-```
